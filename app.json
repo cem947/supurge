@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Süpürge",
+    "slug": "supurge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cemsen.supurge",
+      "infoPlist": { "CFBundleDevelopmentRegion": "tr", "ITSAppUsesNonExemptEncryption": false }
+    },
+    "android": {
+      "package": "com.cemsen.supurge",
+      "adaptiveIcon": { "backgroundColor": "#0A6B57", "foregroundImage": "./assets/android-icon-foreground.png" },
+      "blockedPermissions": ["android.permission.READ_MEDIA_AUDIO", "android.permission.SYSTEM_ALERT_WINDOW"]
+    },
+    "web": { "favicon": "./assets/favicon.png" },
+    "plugins": [
+      ["expo-media-library", {
+        "photosPermission": "Yinelenen fotoğraf ve videoları bulup silmek için arşivine erişir. Hiçbir fotoğraf telefondan çıkmaz.",
+        "savePhotosPermission": "Süpürge arşivine fotoğraf eklemez.",
+        "granularPermissions": ["photo", "video"],
+        "preventAutomaticLimitedAccessAlert": true
+      }],
+      ["expo-contacts", { "contactsPermission": "Yinelenen kişileri bulup silmek için rehberine erişir. Kişiler telefondan çıkmaz." }],
+      ["expo-secure-store", { "faceIDPermission": false }],
+      "expo-image", "expo-sharing"
+    ]
+  }
+}
